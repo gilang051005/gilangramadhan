@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Contact | Mobil Sport</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header-page">
+    <h1>Contact Us</h1>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="profile.html">Profile</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="contact.html">Contact</a>
+</nav>
+
+<section class="section" id="contact">
+  <h2>Contact Us</h2>
+  <p style="margin-bottom:30px;color:#555">
+    Hubungi kami untuk informasi lebih lanjut seputar mobil sport.
+  </p>
+
+  <div class="contact-box">
+    <form onsubmit="kirimForm(); return false;">
+      <input type="text" placeholder="Nama Lengkap" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Subjek">
+      <textarea placeholder="Pesan Anda" rows="5" required></textarea>
+      <button type="submit">Kirim Pesan</button>
+    </form>
+  </div>
+</section>
+
+<footer>
+    © 2026 | Gilang Ramadhan | 251011700840 | 01SIFP015
+</footer>
+
+<script>
+function kirimForm(){
+  alert("Pesan berhasil dikirim. Terima kasih!");
+}
+</script>
+</body>
+</html>
+
